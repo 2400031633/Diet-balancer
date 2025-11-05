@@ -1,0 +1,149 @@
+/* Navbar (same as before) */
+.navbar {
+  background: linear-gradient(90deg, #0077b6, #00b4d8);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  box-shadow: 0px 3px 8px rgba(0,0,0,0.1);
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Modified Home Page ===== */
+.home {
+  text-align: center;
+  background: linear-gradient(to bottom right, #e0f7fa, #ffffff); /* light bluish background to match forms */
+  min-height: 100vh;
+  color: #2c3e50; /* dark text */
+  padding-top: 60px; /* move everything up */
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  background: url("https://images.unsplash.com/photo-1613145993481-90a69ad7d1b3?auto=format&fit=crop&w=1200&q=80")
+    center/cover no-repeat;
+  color: #2c3e50; /* dark text */
+  padding: 60px 20px; /* reduced padding to move hero up */
+}
+
+.hero-overlay {
+  background: none; /* remove dark overlay */
+  display: inline-block;
+  padding: 20px 15px; /* smaller padding */
+  border-radius: 12px;
+}
+
+.hero h1 {
+  font-size: 2.5em;
+  margin-bottom: 5px; 
+}
+
+.hero p {
+  max-width: 700px;
+  margin: 5px auto;
+  font-size: 1.1em;
+  color: #34495e; /* dark gray text */
+}
+
+/* Feature Section */
+.feature-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 20px auto; /* moved section up */
+  gap: 20px;
+}
+
+.feature-card {
+  background: none; /* remove white card bg */
+  border-radius: 12px;
+  width: 250px; /* slightly smaller cards */
+  padding: 10px; /* reduce padding to fit in frame */
+  box-shadow: none; /* remove shadow */
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+}
+
+.feature-card img {
+  width: 100%;
+  height: 150px; /* smaller image */
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.feature-card h3 {
+  margin-top: 10px;
+  color: #0077b6; /* keep accent color */
+}
+
+.feature-card p {
+  color: #555;
+  font-size: 0.9em;
+}
+
+/* ====== Shared Card Layout for Forms ====== */
+.page-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh;
+  background: linear-gradient(to bottom right, #e0f7fa, #ffffff);
+}
+
+.form-card {
+  background: white;
+  width: 380px;
+  padding: 30px 35px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+.form-card h2 {
+  margin-bottom: 20px;
+  color: #0077b6;
+  font-size: 1.6em;
+}
+
+.form-card input,
+.form-card select {
+  width: 100%;
+  padding: 10px 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1em;
+}
+
+.form-card button {
+  background-color: #0077b6;
+  color: white;
+  border: none;
+  padding: 12px;
+  width: 100%;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+
+.form-card button:hover {
+  background-color: #0077b6;
+}

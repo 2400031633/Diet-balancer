@@ -1,0 +1,83 @@
+.recommend-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  background-color: #f9fcff;
+  min-height: 90vh;
+}
+
+.recommend-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0px 6px 16px rgba(0, 0, 0, 0.1);
+  width: 420px;
+  text-align: center;
+}
+
+.recommend-card h2 {
+  color: #005fa3;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.recommend-card input,
+.recommend-card select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background-color: #f2f7fc;
+}
+
+.recommend-card button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background-color: #0077cc;
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.recommend-card button:hover {
+  background-color: #005fa3;
+}
+
+.recommendation-result {
+  margin-top: 25px;
+}
+
+.food-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 15px;
+  gap: 10px;
+}
+
+.food-card {
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+  padding: 8px;
+  width: 120px;
+}
+
+.food-card img {
+  width: 100%;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.food-card p {
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 5px;
+  color: #333;
+}
